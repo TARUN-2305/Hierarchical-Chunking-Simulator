@@ -37,14 +37,21 @@ An interactive, browser-based **Explainable RAG Debugging System** that makes ch
 - Embeddings are simulated with deterministic hashed vectors so the retrieval pipeline stays inspectable and does not require external APIs.
 - Because package installation was not available in this workspace, the app is delivered as a no-build frontend using browser-loaded React/Tailwind assets.
 
-## Run
+## 🚀 Usage
 
-Open [index.html](./index.html) in a browser.
+### 🌐 Directly Use
+To use the app directly, click:
+👉 https://tarun-2305.github.io/Hierarchical-Chunking-Simulator/
 
-If you prefer a local static server, from this folder you can run:
+### 💻 Clone & Run Locally
 
-```powershell
+1. Clone the repository:
+```bash
+git clone https://github.com/tarun-2305/Hierarchical-Chunking-Simulator.git
+cd Hierarchical-Chunking-Simulator
 python -m http.server 8000
+http://localhost:8000
 ```
 
-Then visit `http://localhost:8000`.
+
+
